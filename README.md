@@ -25,13 +25,14 @@ Aplicação simples de terminal que recebe peso e altura, calcula o Índice de M
 
 1. Instale o Python 3.
 2. Clone este repositório.
-3. Execute o arquivo principal do projeto com Python:
+3. No terminal, acesse a pasta do projeto.
+4. Execute:
 
 ```bash
-python nome-do-arquivo.py
+python imc.py
 ```
 
-Substitua `nome-do-arquivo.py` pelo nome do script Python presente neste repositório.
+Informe o peso em quilogramas e a altura em metros quando solicitado.
 
 ## ⚠️ Observação
 
